@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Password</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="center">
+  <h2>Enter Password</h2>
+  <input type="password" id="pass" placeholder="Password">
+  <button onclick="check()">Unlock</button>
+  <p id="msg"></p>
+</div>
+
+<script>
+function check() {
+  const pass = document.getElementById("pass").value;
+
+  if(pass === "8/4/2009") {
+    window.location.href = "massage.html";
+  } else {
+    document.getElementById("msg").innerText = "Wrong password";
+  }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Message</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="center">
+  <h2 id="text"></h2>
+  <button id="nextBtn" onclick="goNext()">Next</button>
+</div>
+
+<script>
+const message = "حبيت اعملك هدية بسيطة يا حبيبتي";
+let i = 0;
+
+function type() {
+  if(i < message.length) {
+    document.getElementById("text").innerHTML += message.charAt(i);
+    i++;
+    setTimeout(type, 80);
+  } else {
+    document.getElementById("nextBtn").style.display = "inline-block";
+  }
+}
+
+function goNext() {
+  window.location.href = "details.html";
+}
+
+type();
+</script>
+
+</body>
+</html>
